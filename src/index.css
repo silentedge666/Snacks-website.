@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+    color: #2D2D2D;
+    background-color: #FEF9F3;
+  }
+  
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Baloo 2', 'Outfit', sans-serif;
+  }
+}
+
+/* Custom scrollbar matching High Density theme */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #F1F1F1;
+  border-radius: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #E63946;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #C12E39;
+}
+
+/* Subtle dot and texture patterns */
+.bg-makhana-dots {
+  background-image: radial-gradient(#E8DCC8 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.bg-bandhani-subtle {
+  background-color: #FFFBF2;
+  background-image: radial-gradient(#F5DEB3 1px, transparent 1px), radial-gradient(#F5DEB3 1px, #FFFBF2 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+

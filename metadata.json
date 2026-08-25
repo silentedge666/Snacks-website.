@@ -1,0 +1,6 @@
+{
+  "name": "ERA Snacks",
+  "description": "Official website for ERA Snacks - Affordable Indian Makhana brand delivering roasted, healthy snacking at ₹20 under the philosophy 'Sehat bhi, Swaad bhi'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
